@@ -1,0 +1,21 @@
+###
+GET http://localhost:8082/pan-service/v1/DTONQ6100V
+
+###
+POST http://localhost:8082/pan-service/v1
+Content-Type: application/json
+
+{
+  "name": "Sushil",
+  "mobile": 9123456780
+}
+
+###
+PUT http://localhost:8082/pan-service/v1
+Content-Type: application/json
+
+{
+  "panId": "DTONQ6100V",
+  "name": "Sushil",
+  "mobile": 9123456781
+}

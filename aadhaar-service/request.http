@@ -1,0 +1,21 @@
+###
+GET http://localhost:8083/aadhaar-service/v1/839383467110
+
+###
+POST http://localhost:8083/aadhaar-service/v1
+Content-Type: application/json
+
+{
+  "name": "Sushil",
+  "mobile": 9123456780
+}
+
+###
+PUT http://localhost:8083/aadhaar-service/v1
+Content-Type: application/json
+
+{
+  "aadhaarId": 839383467110,
+  "name": "Sushil",
+  "mobile": 9123456782
+}

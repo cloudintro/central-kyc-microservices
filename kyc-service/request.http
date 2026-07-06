@@ -1,0 +1,26 @@
+###
+GET http://localhost:8081/kyc-service/v1/2266611436933023047
+
+###
+POST http://localhost:8081/kyc-service/v1
+Content-Type: application/json
+
+{
+  "name": "Sushil",
+  "mobile": 9123456781,
+  "pan": "ABCDE1234F",
+  "aadhaar": 111122223333
+}
+
+###
+PUT http://localhost:8081/kyc-service/v1
+Content-Type: application/json
+
+{
+  "kycId": 2266611436933023047,
+  "name": "Sushil",
+  "mobile": 9123456780,
+  "email": "sushil@example.com",
+  "pan": "ABCDE1234F",
+  "aadhaar": 111122223333
+}
